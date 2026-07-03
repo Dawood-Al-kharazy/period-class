@@ -37,8 +37,6 @@ This project implements a class (e.g. `Period`) for representing amounts of time
 
 ### Building
 
-If the repository uses simple source files (e.g., `src/Period.cpp` and an example `src/main.cpp`), you can build with g++ directly:
-
 ```bash
 g++ -std=c++17 -O2 -Iinclude src/Period.cpp src/main.cpp -o period_example
 ```
@@ -61,7 +59,6 @@ After building, run the example binary:
 
 ## Usage
 
-Include the header where the `Period` (or similarly named) class is declared and use it in your code. Example (illustrative):
 
 ```cpp
 #include "Period.h"
@@ -83,7 +80,6 @@ int main() {
 }
 ```
 
-Note: adapt the example to the actual class API in this repository (constructor names, static factory methods, and member function names may differ).
 
 ## Design & API Overview
 
@@ -93,7 +89,7 @@ Note: adapt the example to the actual class API in this repository (constructor 
   - Provide arithmetic and comparison operators.
   - Offer formatted output for human consumption.
 
-If you want a more detailed README section documenting the exact public API (constructors, methods, operators), I can generate that by inspecting the repository's source files.
+
 
 ## Contributing
 
